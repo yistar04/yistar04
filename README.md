@@ -11,7 +11,7 @@
 </picture>
 
 <!-- profile:auto:fig1-caption:start -->
-**Fig. 1 | How the projects fit together.** **a**, An agent run from request to merged change. Blue boxes are my projects; grey boxes are the tools they connect. A patch that fails PatchWarden's checks goes back to the agent instead of landing. **b**, Stars per repository, for the 8 of my 14 original repositories that have any. **c**, Every tagged release of the eight projects in Table 1, June–December 2026 (59 in total).
+**Fig. 1 | How the projects fit together.** **a**, An agent run from request to merged change. Blue boxes are my projects; grey boxes are the tools they connect. A patch that fails PatchWarden's checks goes back to the agent instead of landing. **b**, Stars per repository, for the 8 of my 14 original repositories that have any. **c**, Every tagged release of the eight projects in Table 1, June–December 2026 (60 in total).
 <!-- profile:auto:fig1-caption:end -->
 
 <br />
@@ -24,14 +24,14 @@
   <tr>
     <td><a href="https://github.com/yistar04/dsh-chatgpt-bridge"><b>dsh-chatgpt-bridge</b></a></td>
     <td>Steer local agent sessions from ChatGPT.</td>
-    <td align="right">29</td>
+    <td align="right">28</td>
     <td><a href="https://github.com/yistar04/dsh-chatgpt-bridge/releases/tag/v0.7.0">v0.7.0</a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/yistar04/dsh-requirements-alignment"><b>dsh-requirements-alignment</b></a></td>
     <td>Settle key decisions before any code.</td>
     <td align="right">8</td>
-    <td><a href="https://github.com/yistar04/dsh-requirements-alignment/releases/tag/v0.5.0-rc.1">v0.5.0-rc.1</a></td>
+    <td><a href="https://github.com/yistar04/dsh-requirements-alignment/releases/tag/v0.6.0">v0.6.0</a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/yistar04/PatchWarden"><b>PatchWarden</b></a></td>
