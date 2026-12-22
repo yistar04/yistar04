@@ -17,7 +17,7 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import profile_figure  # noqa: E402
 
-OWNER = os.environ.get("GITHUB_REPOSITORY_OWNER", "jiezeng2004-design")
+OWNER = os.environ.get("GITHUB_REPOSITORY_OWNER", "yistar04")
 README_PATH = pathlib.Path(os.environ.get("PROFILE_README_PATH", "README.md"))
 ASSETS_DIR = README_PATH.parent / "assets"
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
