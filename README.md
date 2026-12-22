@@ -1,6 +1,6 @@
 ## yistar
 
-<sub>Tools for running AI coding agents under control &nbsp;·&nbsp; <a href="https://yistar.jiezeng2004.me">website</a> &nbsp;·&nbsp; <a href="https://github.com/jiezeng2004-design?tab=repositories&type=source">all repositories</a></sub>
+<sub>Tools for running AI coding agents under control &nbsp;·&nbsp; <a href="https://yistar.jiezeng2004.me">website</a> &nbsp;·&nbsp; <a href="https://github.com/yistar04?tab=repositories&type=source">all repositories</a></sub>
 
 **Abstract.** Coding agents are useful but hard to steer, and harder to check afterwards. I build small, local-first tools that sit around an agent run. One lets me start and steer sessions from ChatGPT; one settles the important decisions before any code is written; one checks every patch before it lands; and one lets an agent look back at earlier sessions. Fig. 1a shows how they connect. Table 1 lists the projects, and Table 2 lists changes I've had merged elsewhere.
 
@@ -22,52 +22,52 @@
 <table>
   <tr><th>Project</th><th>What it does</th><th>Stars</th><th>Latest release</th></tr>
   <tr>
-    <td><a href="https://github.com/jiezeng2004-design/dsh-chatgpt-bridge"><b>dsh-chatgpt-bridge</b></a></td>
+    <td><a href="https://github.com/yistar04/dsh-chatgpt-bridge"><b>dsh-chatgpt-bridge</b></a></td>
     <td>Steer local agent sessions from ChatGPT.</td>
     <td align="right">29</td>
-    <td><a href="https://github.com/jiezeng2004-design/dsh-chatgpt-bridge/releases/tag/v0.7.0">v0.7.0</a></td>
+    <td><a href="https://github.com/yistar04/dsh-chatgpt-bridge/releases/tag/v0.7.0">v0.7.0</a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/jiezeng2004-design/dsh-requirements-alignment"><b>dsh-requirements-alignment</b></a></td>
+    <td><a href="https://github.com/yistar04/dsh-requirements-alignment"><b>dsh-requirements-alignment</b></a></td>
     <td>Settle key decisions before any code.</td>
     <td align="right">8</td>
-    <td><a href="https://github.com/jiezeng2004-design/dsh-requirements-alignment/releases/tag/v0.5.0-rc.1">v0.5.0-rc.1</a></td>
+    <td><a href="https://github.com/yistar04/dsh-requirements-alignment/releases/tag/v0.5.0-rc.1">v0.5.0-rc.1</a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/jiezeng2004-design/PatchWarden"><b>PatchWarden</b></a></td>
+    <td><a href="https://github.com/yistar04/PatchWarden"><b>PatchWarden</b></a></td>
     <td>Check every patch before it lands.</td>
     <td align="right">6</td>
-    <td><a href="https://github.com/jiezeng2004-design/PatchWarden/releases/tag/v1.7.2">v1.7.2</a></td>
+    <td><a href="https://github.com/yistar04/PatchWarden/releases/tag/v1.7.2">v1.7.2</a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/jiezeng2004-design/agentref"><b>agentref</b></a></td>
+    <td><a href="https://github.com/yistar04/agentref"><b>agentref</b></a></td>
     <td>Read-only recall of past agent sessions.</td>
     <td align="right">2</td>
-    <td><a href="https://github.com/jiezeng2004-design/agentref/releases/tag/v0.1.0-alpha.4">v0.1.0-alpha.4</a></td>
+    <td><a href="https://github.com/yistar04/agentref/releases/tag/v0.1.0-alpha.4">v0.1.0-alpha.4</a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/jiezeng2004-design/relay-forge"><b>relay-forge</b></a></td>
+    <td><a href="https://github.com/yistar04/relay-forge"><b>relay-forge</b></a></td>
     <td>Local gateway with provider fallback.</td>
     <td align="right">1</td>
-    <td><a href="https://github.com/jiezeng2004-design/relay-forge/releases/tag/v0.3.3">v0.3.3</a></td>
+    <td><a href="https://github.com/yistar04/relay-forge/releases/tag/v0.3.3">v0.3.3</a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/jiezeng2004-design/CodexJournal-Lite"><b>CodexJournal-Lite</b></a></td>
+    <td><a href="https://github.com/yistar04/CodexJournal-Lite"><b>CodexJournal-Lite</b></a></td>
     <td>Searchable archive of Codex sessions.</td>
     <td align="right">1</td>
-    <td><a href="https://github.com/jiezeng2004-design/CodexJournal-Lite/releases/tag/v1.4.3">v1.4.3</a></td>
+    <td><a href="https://github.com/yistar04/CodexJournal-Lite/releases/tag/v1.4.3">v1.4.3</a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/jiezeng2004-design/ProbeMux"><b>ProbeMux</b></a></td>
+    <td><a href="https://github.com/yistar04/ProbeMux"><b>ProbeMux</b></a></td>
     <td>Probe a model once, configure every agent.</td>
     <td align="right">0</td>
-    <td><a href="https://github.com/jiezeng2004-design/ProbeMux/releases/tag/v0.1.0">v0.1.0</a></td>
+    <td><a href="https://github.com/yistar04/ProbeMux/releases/tag/v0.1.0">v0.1.0</a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/jiezeng2004-design/XJTU-Codex-Theme"><b>XJTU-Codex-Theme</b></a></td>
+    <td><a href="https://github.com/yistar04/XJTU-Codex-Theme"><b>XJTU-Codex-Theme</b></a></td>
     <td>No-restart themes for Codex Desktop.</td>
     <td align="right">1</td>
-    <td><a href="https://github.com/jiezeng2004-design/XJTU-Codex-Theme/releases/tag/v0.3.0">v0.3.0</a></td>
+    <td><a href="https://github.com/yistar04/XJTU-Codex-Theme/releases/tag/v0.3.0">v0.3.0</a></td>
   </tr>
 </table>
 <!-- profile:auto:table1:end -->
@@ -99,4 +99,4 @@
 
 <br />
 
-<sub>Also on this account: <a href="https://github.com/jiezeng2004-design/creator-pulse">creator-pulse</a>, <a href="https://github.com/jiezeng2004-design/x-algorithm-auditor">x-algorithm-auditor</a>, <a href="https://github.com/jiezeng2004-design/DraftPulse">DraftPulse</a>, <a href="https://github.com/jiezeng2004-design/requirements-alignment">requirements-alignment</a>. Figure and tables are regenerated weekly from the GitHub API.</sub>
+<sub>Also on this account: <a href="https://github.com/yistar04/creator-pulse">creator-pulse</a>, <a href="https://github.com/yistar04/x-algorithm-auditor">x-algorithm-auditor</a>, <a href="https://github.com/yistar04/DraftPulse">DraftPulse</a>, <a href="https://github.com/yistar04/requirements-alignment">requirements-alignment</a>. Figure and tables are regenerated weekly from the GitHub API.</sub>
